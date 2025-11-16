@@ -1,0 +1,18 @@
+torch>=1.10.0
+torchvision>=0.11.0
+numpy
+matplotlib
+tqdm==4.64.0
+opencv-python==4.6.0.66
+h5py==3.6.0
+wandb==0.12.18
+rosbag --extra-index-url https://rospypi.github.io/simple/
+roslz4 --extra-index-url https://rospypi.github.io/simple/
+prettytable
+efficientnet-pytorch
+warmup-scheduler
+diffusers==0.11.1
+lmdb
+vit-pytorch
+positional-encodings
+git+https://github.com/ildoonet/pytorch-gradual-warmup-lr.git

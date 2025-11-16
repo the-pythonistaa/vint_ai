@@ -14,6 +14,15 @@ train/gnm_dataset/*
 deployment/model_weights/*
 deployment/topomaps/*
 
+# Virtual environment
+vint_env/
+
+# Generated datasets
+datasets/
+
+# Diffusion policy repo
+diffusion_policy/
+
 .vscode/*
 */.vscode/*
 
